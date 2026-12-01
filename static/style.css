@@ -477,6 +477,11 @@ rect.contribution-day:hover {
   flex-shrink: 0;
 }
 
+.sap-logo {
+  object-fit: contain;
+  border-radius: 0;
+}
+
 .job-left {
   display: flex;
   flex-direction: column;
