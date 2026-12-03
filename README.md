@@ -22,7 +22,7 @@ Not a heavy component-based project, so I skipped the framework overhead and bui
 Hosted on GitHub Pages with a custom domain ([andresilva.tech](https://andresilva.tech)) and HTTPS.
 
 ## Usage of Other(s)
-https://www.reactbits.dev/ | background effects
+HoloMosaic background adapted from the supplied [React Bits](https://www.reactbits.dev/) component for vanilla JavaScript. Settings are in `static/js/holo-mosaic.js`; colors follow the theme and animation respects reduced motion.
 
 Go gopher mascot by [Renee French](https://reneefrench.blogspot.com/), vector by [Takuya Ueda](https://github.com/golang-samples/gopher-vector), used under [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
 

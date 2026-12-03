@@ -719,12 +719,13 @@ rect.contribution-day:hover {
 .resume-gopher {
   position: absolute;
   bottom: calc(100% - 12px);
-  left: 50%;
+  left: calc(50% + 4px);
   z-index: 0;
   width: 26px;
   height: 36px;
   object-fit: contain;
-  transform: translateX(-50%);
+  transform: translateX(-50%) rotate(-10deg);
+  transform-origin: bottom center;
   pointer-events: none;
   user-select: none;
 }
