@@ -24,5 +24,7 @@ Hosted on GitHub Pages with a custom domain ([andresilva.tech](https://andresilv
 ## Usage of Other(s)
 https://www.reactbits.dev/ | background effects
 
+Go gopher mascot by [Renee French](https://reneefrench.blogspot.com/), vector by [Takuya Ueda](https://github.com/golang-samples/gopher-vector), used under [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
+
 ## License
 MIT

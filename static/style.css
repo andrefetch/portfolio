@@ -695,7 +695,7 @@ rect.contribution-day:hover {
     display: flex;
     align-items: center;
     flex-wrap: wrap;
-    row-gap: 8px;
+    row-gap: 36px;
 }
 
 .about-actions {
@@ -703,6 +703,30 @@ rect.contribution-day:hover {
   align-items: center;
   gap: 8px;
   margin-left: auto;
+}
+
+.resume-action {
+  position: relative;
+  display: inline-flex;
+  isolation: isolate;
+}
+
+.resume-btn {
+  position: relative;
+  z-index: 1;
+}
+
+.resume-gopher {
+  position: absolute;
+  bottom: calc(100% - 12px);
+  left: 50%;
+  z-index: 0;
+  width: 26px;
+  height: 36px;
+  object-fit: contain;
+  transform: translateX(-50%);
+  pointer-events: none;
+  user-select: none;
 }
 
 .resume-btn,
