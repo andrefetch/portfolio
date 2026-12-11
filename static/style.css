@@ -63,6 +63,55 @@ html {
   padding-left: 24px;
 }
 
+.site-container::after,
+.site-container > section::after {
+  position: absolute;
+  z-index: -1;
+  transform: translateX(-50%);
+  width: 1px;
+  background: currentColor;
+  opacity: 0.1;
+  pointer-events: none;
+}
+
+.experience-heading > :first-child {
+  anchor-name: --experience-icon;
+}
+
+.contact-heading > :first-child {
+  anchor-name: --contact-icon;
+}
+
+@supports (top: anchor(--experience-icon bottom)) {
+  .site-container::after {
+    content: "";
+    left: anchor(--experience-icon center);
+    top: anchor(--experience-icon bottom);
+    bottom: anchor(--contact-icon top);
+  }
+}
+
+/* Join the section lines across their 40px margins in browsers without anchors. */
+@supports not (top: anchor(--experience-icon bottom)) {
+  .site-container > section {
+    position: relative;
+  }
+
+  .site-container > section::after {
+    content: "";
+    left: 0.4375em;
+    inset-block: -12px -28px;
+  }
+
+  #experience::after {
+    top: calc(var(--experience-padding) + 1em + 1lh);
+  }
+
+  #contact::after {
+    bottom: calc(100% - 0.125em);
+  }
+}
+
 .heading {
   display: flex;
   flex-wrap: wrap;
@@ -188,8 +237,9 @@ html {
     padding-top: 3px;
 }
 
-#projects {
-    padding-top: 30px;
+#experience {
+    --experience-padding: 30px;
+    padding-top: var(--experience-padding);
 }
 
 .project-section-title {
@@ -444,7 +494,6 @@ rect.contribution-day:hover {
 }
 
 .experience-heading {
-    margin-top: 40px;
     color: var(--text-muted);
 }
 
@@ -514,6 +563,7 @@ rect.contribution-day:hover {
 }
 
 .tech-stack-heading {
+    margin-top: 40px;
     color: var(--text-muted);
 }
 
@@ -765,8 +815,8 @@ rect.contribution-day:hover {
     height: auto;
   }
 
-  #projects {
-    padding-top: 20px;
+  #experience {
+    --experience-padding: 20px;
   }
 
   .projects-section {

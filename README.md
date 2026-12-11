@@ -1,6 +1,6 @@
 # Portfolio - andresilva.tech
 
-A sleek, modern, minimalist portfolio that gets straight to the point, a one pager that includes an about section, projects, experience, tech stack, and how to contact. Responsive for all modern devices.
+A sleek, modern, minimalist portfolio that gets straight to the point, a one pager that includes an about section, experience, projects, tech stack, and how to contact. Responsive for all modern devices.
 
 **Live Site:** [andresilva.tech](https://andresilva.tech)
 
@@ -13,8 +13,8 @@ Not a heavy component-based project, so I skipped the framework overhead and bui
 
 ## Sections
 - **About:** dark-theme, tab-switcher layout
-- **Projects:** featured work with links
 - **Experience:** background/timeline
+- **Projects:** featured work with links
 - **Tech Stack:** tools and languages I work with
 - **Contact:** how to reach me
 

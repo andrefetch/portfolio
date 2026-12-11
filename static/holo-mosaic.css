@@ -19,5 +19,5 @@
   z-index: 0;
   pointer-events: none;
   /* Fade the rendered dots without changing the dither pattern. */
-  opacity: 0.12;
+  opacity: 0.06;
 }
