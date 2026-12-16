@@ -565,15 +565,26 @@ rect.contribution-day:hover {
   font-size: 0.9rem;
 }
 
-.tech-stack-heading {
-    margin-top: 40px;
-    color: var(--text-muted);
+.tech-stack-heading,
+.contact-heading {
+  margin: 40px 0 16px;
+  color: var(--text-muted);
+}
+
+.section-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 16px;
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  box-shadow: var(--card-shadow);
 }
 
 .tech-stack {
   display: flex;
   gap: 20px;
-  padding: 6px 0;
   line-height: 25px;
 }
 
@@ -651,19 +662,6 @@ rect.contribution-day:hover {
   image-rendering: pixelated;
 }
 
-.contact-heading {
-  color: var(--text-muted);
-  margin-bottom: 16px;
-  margin-top: 40px;
-}
-
-.contact-links {
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
-  cursor: pointer;
-}
-
 .contact-link {
   display: inline-flex;
   align-items: center;
@@ -685,7 +683,7 @@ rect.contribution-day:hover {
 }
 
 .email-contact {
-  cursor: pointer;
+  flex-wrap: wrap;
 }
 
 .more-projects-btn {
@@ -740,7 +738,6 @@ rect.contribution-day:hover {
   border-color: var(--border-image);
   border-style: solid;
   padding: 5px 10px;
-  margin-left: 325px;
   font-size: 0.8rem;
 }
 
@@ -855,7 +852,11 @@ rect.contribution-day:hover {
     grid-column: 2;
   }
 
-  .contact-email-copy {
-    margin-left: 10px;
+  .tech-stack {
+    gap: 12px;
+  }
+
+  .tech-stack p:first-child {
+    width: 80px;
   }
 }
