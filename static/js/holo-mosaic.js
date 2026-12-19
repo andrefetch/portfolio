@@ -208,8 +208,7 @@ vec4 shade(vec2 frag, float solid) {
 
   float t = uTime;
   float flow = vn3(vec3(s * (1.4 * uSwirl) + seed * 0.013, t * 0.05));
-  vec2 rc = vec2(0.15 + 0.22 * sin(t * 0.07), -0.05 + 0.16 * cos(t * 0.053));
-  float rip = sin(length(s - rc) * 26.0 - t * 1.2) * 0.5 + 0.5;
+  float rip = sin(length(s) * 26.0 - t * 1.2) * 0.5 + 0.5;
   float phi = 6.2831853 * mix(flow, h1, uScatter) + uRipple * 0.9 * rip;
   vec3 T = vec3(cos(phi), sin(phi), 0.0);
   T = normalize(T - dot(T, N) * N);
